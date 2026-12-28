@@ -34,3 +34,4 @@ footer{background:#071830;color:#aebccd;padding:52px 0 24px;font-size:.93rem}foo
 .menu{display:none;width:100%;flex-direction:column;align-items:flex-start;padding-bottom:18px;gap:14px}.menu.open{display:flex}
 .split,.cards{grid-template-columns:1fr}.steps,.cols{grid-template-columns:1fr 1fr}.flip .pic{order:0}section{padding:48px 0}.hero{padding:64px 0}}
 .logo img{width:190px;height:auto}footer .logo img{filter:brightness(0) invert(1);margin-bottom:12px}.vid{width:100%;max-width:340px;justify-self:center;border-radius:8px}.link{text-decoration:none;color:inherit;display:block}.link:hover{box-shadow:0 8px 24px rgba(11,35,65,.14)}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.gallery .pic{aspect-ratio:4/3}
+footer .logo img{filter:none}
