@@ -35,3 +35,11 @@ footer{background:#071830;color:#aebccd;padding:52px 0 24px;font-size:.93rem}foo
 .split,.cards{grid-template-columns:1fr}.steps,.cols{grid-template-columns:1fr 1fr}.flip .pic{order:0}section{padding:48px 0}.hero{padding:64px 0}}
 .logo img{width:190px;height:auto}footer .logo img{filter:brightness(0) invert(1);margin-bottom:12px}.vid{width:100%;max-width:340px;justify-self:center;border-radius:8px}.link{text-decoration:none;color:inherit;display:block}.link:hover{box-shadow:0 8px 24px rgba(11,35,65,.14)}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.gallery .pic{aspect-ratio:4/3}
 footer .logo img{filter:none}
+:root{--n:#0b1f33;--g:#2fe0a8;--m:#f1f6f5}h1,h2,h3{font-family:Sora,system-ui,sans-serif}
+.btn{border-radius:40px}.ghost{color:#fff}.hero{background:linear-gradient(90deg,rgba(11,31,51,.96) 35%,rgba(19,61,82,.6)),var(--bg) center/cover}.band{background:#0b1f33}
+header{position:sticky;top:0;z-index:5;background:#fff}header nav{display:flex;align-items:center;flex-wrap:wrap;gap:26px;min-height:76px}header nav>a:not(.logo){font-weight:600;font-size:.95rem;text-decoration:none}header nav .btn{padding:9px 20px}
+.logo{margin-right:auto;font:700 1.6rem Sora,system-ui,sans-serif;letter-spacing:-.04em;color:#0b1f33;text-decoration:none}.logo b{color:#2fe0a8;margin:0}
+footer{background:#071625;color:#9fb2c2;padding:64px 0 26px;font-size:.92rem}footer .logo{color:#fff;margin:0}
+footer .w.cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:36px;align-items:start}footer h4{color:#fff;font:600 1rem Sora,sans-serif;margin-bottom:12px}footer a:not(.logo):not(.btn){display:block;color:#9fb2c2;padding:4px 0;text-decoration:none}footer .cols p{margin:14px 0}
+.w{width:min(1140px,100% - 40px);margin:auto}footer .base{border-top:1px solid #17324a;margin-top:42px;padding-top:20px}
+@media(max-width:900px){footer .w.cols{grid-template-columns:1fr 1fr}header{position:static}header nav{gap:14px;padding:12px 0}}@media(max-width:580px){footer .w.cols{grid-template-columns:1fr}}
